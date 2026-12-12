@@ -69,7 +69,7 @@ python app.py
 
 Internship
 
-CodeAlpha – Python Programming Internship
+CodeAlpha 
 
 Task 02: FAQ Chatbot
 
