@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FAQBot | Intelligent Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Header -->
+        <header>
+            <div class="logo">🤖</div>
+
+            <div class="brand">
+                <h1>FAQBot</h1>
+                <p>Your Intelligent FAQ Assistant</p>
+            </div>
+
+            <button id="new-chat-btn" type="button">
+                ＋ New Chat
+            </button>
+
+            <span class="status">● Online</span>
+        </header>
+
+        <!-- Chat Area -->
+        <main id="chat-box">
+
+            <div class="message bot">
+    Hey! I'm FAQBot, your smart assistant. 🤖
+    Curious minds are always welcome here!
+            </div>
+
+        </main>
+
+        <!-- Suggested Questions -->
+        <div class="suggestions" id="suggestions">
+
+            <button type="button"
+                onclick="sendSuggestion('What is Artificial Intelligence?')">
+                🤖 Artificial Intelligence
+            </button>
+
+            <button type="button"
+                onclick="sendSuggestion('What is Python?')">
+                💻 Python
+            </button>
+
+            <button type="button"
+                onclick="sendSuggestion('What is Machine Learning?')">
+                🧠 Machine Learning
+            </button>
+
+            <button type="button"
+                onclick="sendSuggestion('How do I apply for internships?')">
+                🎓 Internships
+            </button>
+
+            <button type="button"
+                onclick="sendSuggestion('How can I track my order?')">
+                📦 Order Tracking
+            </button>
+
+            <button type="button"
+                onclick="sendSuggestion('What is UPI?')">
+                💳 UPI
+            </button>
+
+        </div>
+
+        <!-- Custom Chat Input -->
+        <form id="chat-form">
+
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Message FAQBot..."
+                autocomplete="off"
+                maxlength="500"
+                required
+            >
+
+            <button type="submit" id="send-btn">
+                Send ➤
+            </button>
+
+        </form>
+
+        <!-- Footer -->
+        <footer>
+            <span>DEVELOPED BY</span>
+
+            <strong>❤️ MANIKANTHA REVANKAR</strong>
+
+           <strong><p>Crafted with curiosity. Built with intelligence. 🚀</p></strong> 
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+[
+    {
+        "category": "Education",
+        "question": "What is Python?",
+        "answer": "Python is a high-level programming language used for web development, automation, data science and artificial intelligence."
+    },
+    {
+        "category": "Education",
+        "question": "What is programming?",
+        "answer": "Programming is the process of writing instructions that tell a computer how to perform tasks."
+    },
+    {
+        "category": "Education",
+        "question": "What is HTML?",
+        "answer": "HTML stands for HyperText Markup Language. It is used to create the structure of web pages."
+    },
+    {
+        "category": "Technology",
+        "question": "What is Artificial Intelligence?",
+        "answer": "Artificial Intelligence is technology that enables machines to perform tasks that normally require human intelligence."
+    },
+    {
+        "category": "Technology",
+        "question": "What is Machine Learning?",
+        "answer": "Machine Learning is a branch of AI that allows computers to learn patterns from data."
+    },
+    {
+        "category": "Technology",
+        "question": "What is cloud computing?",
+        "answer": "Cloud computing provides computing services such as storage, servers and databases over the internet."
+    },
+    {
+        "category": "Shopping",
+        "question": "How can I track my order?",
+        "answer": "You can track your order using the tracking ID available in your order confirmation."
+    },
+    {
+        "category": "Shopping",
+        "question": "What is a refund?",
+        "answer": "A refund is the return of money to a customer after a purchase is cancelled or a product is returned."
+    },
+    {
+        "category": "Banking",
+        "question": "What is UPI?",
+        "answer": "UPI stands for Unified Payments Interface. It allows users to make instant digital payments between bank accounts."
+    },
+    {
+        "category": "Banking",
+        "question": "What is internet banking?",
+        "answer": "Internet banking allows customers to access banking services and manage their accounts online."
+    },
+    {
+        "category": "Career",
+        "question": "What is an internship?",
+        "answer": "An internship is a temporary work experience that helps students develop practical skills."
+    },
+    {
+        "category": "Career",
+        "question": "What is GitHub?",
+        "answer": "GitHub is a platform used to host, manage and collaborate on software development projects using Git."
+    },
+    {
+        "category": "Travel",
+        "question": "What is online ticket booking?",
+        "answer": "Online ticket booking allows people to reserve travel tickets through websites or mobile applications."
+    },
+    {
+        "category": "General",
+        "question": "What is the internet?",
+        "answer": "The internet is a global network that connects computers and devices to share information."
+    },
+    {
+        "category": "General",
+        "question": "What is a chatbot?",
+        "answer": "A chatbot is a software application that interacts with users through text or voice conversations."
+    }
+]
